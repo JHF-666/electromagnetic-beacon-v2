@@ -1,0 +1,5 @@
+* -text
+*.md text eol=lf
+*.epcb2 diff
+*.esch2 diff
+*.eprj3 diff
